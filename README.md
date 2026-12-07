@@ -1,16 +1,34 @@
 ## Hi there 👋
+# Hi there, I'm Ziad Mohamed Fadel 👋
 
-<!--
-**zeyadfadel23072008-lgtm/zeyadfadel23072008-lgtm** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+First-year **Computer Science** student at the **Faculty of Computing and Information Technology (FCIT), Innovation University** 🇪🇬. Passionate about software development, hardware integration, and building practical systems from the ground up.
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 Featured Projects
+
+* **🤖 MILO Desktop Robot** *(Team Project)*
+  * An interactive desktop robot built with **ESP32-S3** and AI capabilities, featuring OLED expressions, voice interaction, and PC automation.
+  * **My Role:** System Integration, Hardware/Software Testing, and Technical Documentation.
+  
+
+---
+
+### 🛠️ Technical Skills
+
+* **Programming Languages:** C++,
+* **Hardware & Embedded Systems:** ESP32-S3, Computer Hardware Architecture, Digital Logic Design
+* **Tools & Environments:** Visual Studio, Git, GitHub
+
+---
+
+### 📜 Certifications
+
+* **Computer Hardware Basics** — *Cisco Networking Academy & Innovation University* (Issued: Dec 2026 | Cert ID: `bec198a5-379b-4ad0-942d-8c0a8080eed4`)
+
+---
+
+### 📫 Connect with Me
+
+* **University:** Innovation University — FCIT
+* **Interests:** Embedded Systems, C++ Development, Game Design,CyberSecurity
